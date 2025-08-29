@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestWeb", "TestWeb\TestWeb.csproj", "{6F84E3B2-4F5A-42A4-88E2-7E70786C0C9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test.DataAccess", "Test.DataAccess\Test.DataAccess.csproj", "{CF30DCFC-6E94-495C-94C2-A22A45074E29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test.Models", "Test.Models\Test.Models.csproj", "{BD2C5B76-12D5-4EA9-B8D4-B4AA514EF83F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F84E3B2-4F5A-42A4-88E2-7E70786C0C9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F84E3B2-4F5A-42A4-88E2-7E70786C0C9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F84E3B2-4F5A-42A4-88E2-7E70786C0C9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F84E3B2-4F5A-42A4-88E2-7E70786C0C9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF30DCFC-6E94-495C-94C2-A22A45074E29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF30DCFC-6E94-495C-94C2-A22A45074E29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF30DCFC-6E94-495C-94C2-A22A45074E29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF30DCFC-6E94-495C-94C2-A22A45074E29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD2C5B76-12D5-4EA9-B8D4-B4AA514EF83F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD2C5B76-12D5-4EA9-B8D4-B4AA514EF83F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD2C5B76-12D5-4EA9-B8D4-B4AA514EF83F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD2C5B76-12D5-4EA9-B8D4-B4AA514EF83F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B611F87-B867-485A-937C-1B4FA3BCC08F}
+	EndGlobalSection
+EndGlobal

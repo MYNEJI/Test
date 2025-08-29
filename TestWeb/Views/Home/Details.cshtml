@@ -1,0 +1,89 @@
+﻿@model Project
+@{
+    ViewData["Title"] = "Project Details";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">@Model.Name</h2>
+        <p class="text-muted mb-1">
+            Manager: <span class="fw-semibold">@Model.Manager.FirstName @Model.Manager.LastName</span>
+        </p>
+        <p class="text-muted">Priority: <span class="fw-semibold">@Model.Priority</span></p>
+        <a asp-action="Index" class="btn btn-outline-primary btn-sm px-3">
+            ← Back to home
+        </a>
+    </div>
+
+    <div class="row g-4">
+        <!-- Project Info -->
+        <div class="col-lg-6">
+            <div class="p-4 border rounded-3 shadow-sm bg-white h-100">
+                <h5 class="fw-bold mb-3">Project Info</h5>
+                <p><span class="text-secondary">Customer Company:</span> @Model.CustomerCompany</p>
+                <p><span class="text-secondary">Executor Company:</span> @Model.ExecutorCompany</p>
+
+                <div class="row text-center mt-4">
+                    <div class="col-6">
+                        <div class="text-secondary">Start Date</div>
+                        <div class="fw-bold text-primary">@Model.StartDate.ToString("dd.MM.yyyy")</div>
+                    </div>
+                    <div class="col-6">
+                        <div class="text-secondary">End Date</div>
+                        <div class="fw-bold text-primary">@Model.EndDate.ToString("dd.MM.yyyy")</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documents -->
+        <div class="col-lg-6">
+            <div class="p-4 border rounded-3 shadow-sm bg-white h-100">
+                <h5 class="fw-bold mb-3">Documents</h5>
+                @if (Model.ProjectDocuments != null && Model.ProjectDocuments.Any())
+                {
+                    <ul class="list-unstyled">
+                        @foreach (var doc in Model.ProjectDocuments)
+                        {
+                            <li class="mb-2">
+                                <i class="bi bi-file-earmark-text text-primary me-2"></i>
+                                <a href="@doc.DocumentUrl" download="@doc.FileName" class="text-decoration-none">
+                                    @doc.FileName
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-muted fst-italic">No documents uploaded.</p>
+                }
+            </div>
+        </div>
+
+        <!-- Employees -->
+        <div class="col-12">
+            <div class="p-4 border rounded-3 shadow-sm bg-white">
+                <h5 class="fw-bold mb-3">Project Employees</h5>
+                @if (Model.ProjectEmployees != null && Model.ProjectEmployees.Any())
+                {
+                    <div class="row g-3">
+                        @foreach (var pe in Model.ProjectEmployees)
+                        {
+                            <div class="col-md-4">
+                                <div class="p-3 border rounded text-center bg-light h-100">
+                                    <i class="bi bi-person-circle fs-3 text-secondary mb-2"></i>
+                                    <div class="fw-semibold">@pe.Employee.FirstName @pe.Employee.LastName</div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted fst-italic">No employees assigned.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
